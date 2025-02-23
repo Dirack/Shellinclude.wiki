@@ -1,6 +1,6 @@
 # Bem vindo ao Shellinclude wiki!
 
-![tux com bandeira do projeto GNU](https://github.com/Dirack/Shellinclude/blob/master/imagens/tux.jpeg)
+![tux com bandeira do projeto GNU](https://github.com/Dirack/Shellinclude/blob/master/res/tux.jpeg)
 
 
 A Shellinclude é uma biblioteca shell script com vários programas utilitários que ajudam a facilitar tarefas
