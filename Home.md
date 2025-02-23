@@ -8,7 +8,9 @@ rotineiras do programador no sistema operacional Linux Ubuntu.
 Os scripts da Shellinclude também podem ser utilizados como templates para outros programadores desenvolverem
 os seus próprios programas.
 
-### Programas da versão atual - [v0.1.0-beta.1](https://github.com/Dirack/Shellinclude/releases/tag/v0.1.0-beta.1) (Beta)
+### Programas disponíveis
+
+A seguir, temos um resumo dos programas e utilitários disponíveis na biblioteca
 
 * **[lipsum](https://github.com/Dirack/Shellinclude/wiki/lipsum)**: Gerar texto aleatório na tela do terminal (dummy text).
 * **[cabecalho](https://github.com/Dirack/Shellinclude/wiki/cabecalho)**: Gerar cabeçalho para o código fonte de um programa com objetivo, nome do programa e etc.
@@ -19,10 +21,15 @@ os seus próprios programas.
   * [mensagemErro](https://github.com/Dirack/Shellinclude/wiki/mensagemErro): Formatar mensagem de erro dos programas da biblioteca Shellinclude
   * [mensagemAjuda](https://github.com/Dirack/Shellinclude/wiki/mensagemAjuda): Formatar mensagem de ajuda dos programas da biblioteca Shellinclude
 
-### Contribua com a próxima versão - [v1.0.0](https://github.com/Dirack/Shellinclude/issues) (Estável)
-* **[suinstall](https://github.com/Dirack/Shellinclude/wiki/suinstall)**: Instalar o pacote de processamento sísmico Seismic Unix.
-* **[madagainstall](https://github.com/Dirack/Shellinclude/wiki/madagainstall)**: Instalar o pacote de processamento sísmico Madagascar.
-* **[backup](https://github.com/Dirack/Shellinclude/wiki/backup)**: Fazer o backup de um arquivo ou de uma lista de arquivos em um arquivo zipado na pasta atual.
-* **[lembrete](https://github.com/Dirack/Shellinclude/wiki/lembrete)**: Armazenar lembretes e idéias.
-* **[morse](https://github.com/Dirack/Shellinclude/wiki/morse)**: Enviar email pelo terminal.
-* **[getscons](https://github.com/Dirack/Shellinclude/wiki/getscons)**: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual.
+### Contribua com a próxima versão
+
+Você pode contribuir para a próxima versão deste projeto implementando alguma das funcionalidades listadas
+na nossa [Página de issues](https://github.com/Dirack/Shellinclude/issues), ou contribuindo com versões e sugestões dos novos
+programas listados a seguir:
+
+* **suinstall**: Instalar o pacote de processamento sísmico Seismic Unix no linux ubuntu.
+* **madagainstall**: Instalar o pacote de processamento sísmico Madagascar no linux ubuntu.
+* **backup**: Fazer o backup de um arquivo ou de uma lista de arquivos em um arquivo zipado na pasta atual.
+* **lembrete**: Armazenar lembretes e idéias.
+* **morse**: Enviar email pelo terminal.
+* **getscons**: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual.
