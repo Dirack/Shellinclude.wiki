@@ -33,3 +33,6 @@ programas listados a seguir:
 * **lembrete**: Armazenar lembretes e idéias.
 * **morse**: Enviar email pelo terminal.
 * **getscons**: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual.
+* **toolbox**: Funções utilitárias do Madagascar.
+* **termcolo**: Exibir mensagens coloridas e formatadas na tela do terminal.
+* **utils**: Funções utilitárias para shell script (framework).
