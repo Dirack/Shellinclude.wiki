@@ -1,7 +1,12 @@
-* [v0.1.0-beta.1](https://github.com/Dirack/Shellinclude/releases/tag/v0.1.0-beta.1) (Beta) - Versão Beta compacta com os principais scripts da shellinclude
+# Histórico de versões (Changelog)
 
-  * **cabecalho**: Gerar o cabeçalho para um arquivo de programa com objetivo, nome do programa e etc.
-  * **comp**: Compilar e instalar programas à versão local do pacote de processamento sísmico MADAGASCAR.
-  * **img**: Converter arquivos .vpl (arquivos de imagem do MADAGASCAR) em imagens .jpeg
-  * **jonas**: Criar atalhos para pastas e aliases permanentes.
-  * **lipsum**: Gerar texto aleatório na tela do terminal (Lorem Ipsum).
+Todas as mudanças relevantes deste projeto são documentadas no nosso
+[histórico de releases](https://github.com/Dirack/Shellinclude/releases).
+
+O formato do histórico é baseado no modelo [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+e este projeto utiliza o [Semantic Versioning (versionamento semântico))](https://semver.org/spec/v2.0.0.html).
+
+## Contribua com a próxima versão
+
+Você pode contribuir com a próxima versão deste projeto implementando alguma das issues ou outras
+funcionalidades listadas na nossa [Página de issues](https://github.com/Dirack/Shellinclude/issues)
